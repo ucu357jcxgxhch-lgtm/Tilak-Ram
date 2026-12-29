@@ -1,0 +1,7 @@
+{
+  "name": "tilak-ram-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless chat UI and model selector preview",
+  "scripts": { "build": "node build.js" }
+}
