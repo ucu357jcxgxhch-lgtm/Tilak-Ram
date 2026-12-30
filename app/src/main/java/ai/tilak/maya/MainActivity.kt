@@ -50,7 +50,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
   body.addView(txt("Good evening,",15f,0xFFD1D8F2.toInt()))
   body.addView(txt("Tilak",28f,Color.WHITE,true))
   status=txt("माया तैयार है…",14f,lavender);body.addView(status)
-  val avatarFrame=FrameLayout(this).apply{background=GradientDrawable(GradientDrawable.Orientation.TL_BR,intArrayOf(0xFF263D89.toInt(),0xFF111D53.toInt())).apply{cornerRadius=26f;setStroke(3,0xFF719BFF.toInt()};}}
+  val avatarFrame=FrameLayout(this).apply{background=GradientDrawable(GradientDrawable.Orientation.TL_BR,intArrayOf(0xFF263D89.toInt(),0xFF111D53.toInt())).apply{cornerRadius=26f;setStroke(3,0xFF719BFF.toInt())}}
   avatarFrame.addView(txt("👩🏻‍🎤",112f).apply{gravity=Gravity.CENTER;setOnClickListener{speak("नमस्ते! मैं माया हूँ। बताइए क्या करना है?")}},FrameLayout.LayoutParams(-1,-1))
   avatarFrame.addView(txt("✦ MAYA AI",12f).apply{setPadding(12,7,12,7);background=rounded(0xAA334C9B.toInt(),28f)},FrameLayout.LayoutParams(-2,-2,Gravity.TOP or Gravity.END).apply{setMargins(0,9,9,0)})
   body.addView(avatarFrame,LinearLayout.LayoutParams(-1,dp(270)).apply{setMargins(0,12,0,12)})
